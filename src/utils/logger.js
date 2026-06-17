@@ -1,11 +1,10 @@
-const LOG_API_URL = 'http://20.244.186.213/evaluation-service/logs'
+const LOG_API_URL = 'http://4.224.186.213/evaluation-service/logs'
 
 const ALLOWED_STACKS = ['frontend', 'backend']
 const ALLOWED_LEVELS = ['debug', 'info', 'warn', 'error', 'fatal']
 
 const getAccessToken = () => import.meta.env.VITE_ACCESS_TOKEN ?? ''
 
-// Reusable logging helper used across the app.
 export const log = async (stack, level, packageName, message) => {
   const normalizedStack = String(stack).toLowerCase()
   const normalizedLevel = String(level).toLowerCase()

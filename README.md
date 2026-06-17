@@ -39,3 +39,27 @@ This is the frontend evaluation project for Afford Medical Technologies. It is a
 - `src/components/NotificationCard.jsx` - The individual component for displaying a single notification.
 - `src/services/api.js` - Contains the robust fetch logic and logging requirements for the evaluation API.
 - `src/App.css` & `src/index.css` - Custom styling files that deliver the high-end dark mode aesthetic.
+
+## Evaluation Codes
+
+```json
+{
+  "email": "vtu24911@veltech.edu.in",
+  "name": "Mudde Jitendra Babu",
+  "rollNo": "vtu24911",
+  "accessCode": "juFphv",
+  "clientID": "39e7a86e-a457-4401-8356-bfe981a39c82",
+  "clientSecret": "YyrezfjDBzWatnDb"
+}
+```
+
+```json
+{
+    "email": "vtu24911@veltech.edu.in",
+    "name": "mudde jitendra babu",
+    "rollNo": "vtu24911",
+    "accessCode": "juFphv",
+    "clientID": "39e7a86e-a457-4401-8356-bfe981a39c82",
+    "clientSecret": "YyrezfjDBzWatnDb"
+}
+```
