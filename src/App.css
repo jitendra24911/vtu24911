@@ -1,0 +1,208 @@
+.page {
+  width: min(1000px, calc(100% - 32px));
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.hero {
+  padding: 32px;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #666;
+}
+
+.hero h1 {
+  margin: 0 0 12px;
+  font-size: 2.5rem;
+  color: #000;
+}
+
+.intro {
+  margin: 0;
+  color: #444;
+  line-height: 1.6;
+}
+
+.panel {
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+}
+
+.panel-header,
+.controls,
+.notification-card__header,
+.notification-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.panel-header {
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.panel h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #111;
+}
+
+.status {
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  background: #f0f0f0;
+  color: #333;
+  border: 1px solid #ccc;
+}
+
+.notice {
+  padding: 16px;
+  background: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.control span {
+  font-weight: 500;
+  color: #555;
+}
+
+.control select {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.page-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: #f5f5f5;
+  border-radius: 4px;
+  border: 1px solid #eee;
+}
+
+.pagination {
+  display: flex;
+  gap: 8px;
+}
+
+.pagination button,
+.notification-card__button {
+  padding: 8px 16px;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  color: #333;
+}
+
+.pagination button:hover:not(:disabled),
+.notification-card__button:hover:not(:disabled) {
+  background: #f5f5f5;
+  border-color: #999;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.notification-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.notification-card {
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.notification-card--unread {
+  border-left: 4px solid #000;
+}
+
+.notification-card--read {
+  opacity: 0.7;
+  background: #fafafa;
+}
+
+.notification-chip {
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  background: #f9f9f9;
+  color: #333;
+}
+
+.notification-card__time {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.notification-card__message {
+  margin: 16px 0;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #222;
+}
+
+.read-badge {
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+.read-badge--read {
+  background: #eee;
+  color: #666;
+}
+
+.read-badge--unread {
+  background: #000;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .panel-header, .controls, .notification-card__header, .notification-card__footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
